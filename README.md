@@ -1708,3 +1708,4 @@ Pricing Theory I / Applied Probability for Mathematical Finance - University of 
 ### Related
 
 - [Theoretical Computer Science Awesome List](https://github.com/mostafatouny/awesome-theoretical-computer-science)
+- [Awesome AI4SE Courses: university and online courses on AI, LLMs and coding agents for software engineering](https://github.com/nashid/awesome-ai4se-courses)
