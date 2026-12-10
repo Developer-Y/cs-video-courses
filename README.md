@@ -763,6 +763,7 @@ Table of Contents
   - [Build DeepSeek from Scratch - Vizuara](https://www.youtube.com/playlist?list=PLPTV0NXA_ZSiOpKKlHCyOq9lnp-dLvlms)
   - [Reasoning LLMs from Scratch - Vizuara](https://www.youtube.com/playlist?list=PLPTV0NXA_ZSijcbUrRZHm6BrdinLuelPs)
   - [KAIST CS492(C): Diffusion and Flow Models (Fall 2025)](https://www.youtube.com/playlist?list=PLyi5FHzX7hBzC698EjqgxQJG7pNPQyYyc) ([2024](https://www.youtube.com/playlist?list=PLyi5FHzX7hBxtkKUZLRdiq5C01QimCno2))
+  - [KAIST CS492(D): Diffusion Models and Their Applications (Fall 2024)](https://mhsung.github.io/kaist-cs492d-fall-2024/)
   - [Mathematics of Generative Modelling (Spring 2024) - IIIT Hyderabad](https://www.youtube.com/playlist?list=PLSPVGYqSR1PSGhb3HVQM_PIW9rur3qVwQ) ([2023](https://www.youtube.com/playlist?list=PLSPVGYqSR1PTDHtx2mN2_D9SEj25NJrMU))
   - [NYCU Deep Generative Models 2025](https://www.youtube.com/playlist?list=PLl6jkZVaP8zrR-UikQB-AXJyqpvGxMLGT)
   - [COMPSCI 690L | Deep Generative Models | 2024 | Sajjad Amini](https://www.youtube.com/playlist?list=PL_lIXwwDFn7gSTFiTi_rPzSzzAojAuuxA)
