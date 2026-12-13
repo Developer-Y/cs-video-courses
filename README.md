@@ -904,6 +904,7 @@ Table of Contents
 - [Columbia ELEN E4703 Wireless Communications spring 2006, by Angel Lozano](https://www.youtube.com/playlist?list=PLIygTcviGPKAaY0VGGjQ2whITq23AOjaR)
 - [Columbia COMS W4119 Computer Networks fall 2004, by Vishal Misra](https://www.youtube.com/playlist?list=PLIygTcviGPKCh6XgTHofe6zPK_LQ_nVW3)
 - [Columbia ELEN E4710 An Introduction to Network Engineering fall 2004, by Dan Rubenstein](https://www.cs.columbia.edu/~danr/courses/4710/Fall04/) ([Videos](https://www.youtube.com/playlist?list=PLIygTcviGPKClQelPKe2f05aReRMncyR7))
+- [Mobile Communications - Freie Universität Berlin](https://www.mi.fu-berlin.de/inf/groups/ag-tech/teaching/resources/Mobile_Communications/course_Material/index.html) ([Videos - 2020](https://ftp.mi.fu-berlin.de/pub/schiller/inverted/MobCom/))
 - [Data Communication - IIT Kharagpur](https://nptel.ac.in/courses/106105082/)
 - [Error Correcting Codes - IISC Bangalore](https://nptel.ac.in/courses/117108044/)
 - [Information Theory and Coding - IIT Bombay](https://nptel.ac.in/courses/117101053/)
