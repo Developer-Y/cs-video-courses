@@ -15,6 +15,7 @@ Table of Contents
 
 ------------------------------
 - [Introduction to Computer Science](#introduction-to-computer-science)
+- - IIT Bombay - e-Postgraduate Diploma in Computer Science and Engineering | [computer science and ai course](https://www.mygreatlearning.com/iit-bombay-e-postgraduate-diploma-computer-science-engineering)
 - [Data Structures and Algorithms](#data-structures-and-algorithms)
 - [Systems Programming](#systems-programming)
   * [Operating Systems](#operating-systems)
