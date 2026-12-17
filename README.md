@@ -1220,7 +1220,7 @@ Table of Contents
 - **Parallel Computer Architecture**
   - [15-418 - Parallel Computer Architecture and Programming, CMU](http://15418.courses.cs.cmu.edu/spring2015/) ([Lecture Videos](https://scs.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a5862643-2416-49ef-b46b-13465d1b6df0%22))
   - [CS 267 Applications of Parallel Computers, Spring 18 - UC Berkeley](https://sites.google.com/lbl.gov/cs267-spr2018/) ([YouTube-Spring 18](https://www.youtube.com/playlist?list=PLkFD6_40KJIx1CL7aIN9BwFL_sttEzfQ7)) ([Notes-Spring 16](https://people.eecs.berkeley.edu/~demmel/cs267_Spr16/)) ([YouTube-Spring 16](https://www.youtube.com/playlist?list=PLkFD6_40KJIzSfxr35ZT59-LZcibZmfp2))
-  - [CS149 - Parallel Computing - Fall 2023 - Kayvon Fatahalian and Kunle Olukotun - Stanford University](https://gfxcourses.stanford.edu/cs149/fall23) ([Lecture Videos - Stanford Online](https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp))
+    - [CS149 - Parallel Computing - Fall 2023 - Kayvon Fatahalian and Kunle Olukotun - Stanford University](https://gfxcourses.stanford.edu/cs149/fall23) ([Stanford Online | YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp))
   - [MOOC - Heterogeneous Parallel Programming - Coursera](http://academictorrents.com/details/8903d0871c652b96c7b29db738cea76902d65888)
   - [ECE 498AL - Programming Massively Parallel Processors](https://nanohub.org/resources/7225)
   - [ECE 1756 - Reconfigurable Computing and FPGA Architecture - University of Toronto - Fall 2020](https://www.youtube.com/playlist?list=PLUKkY-JJArvBOeaNPXBz5Pe3gXuBqdeSA) ([YouTube-Fall 2022](https://www.youtube.com/@UofT-FPGA/streams))
