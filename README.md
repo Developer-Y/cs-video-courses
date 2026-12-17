@@ -749,6 +749,7 @@ Table of Contents
   - [Introduction to Large Language Models (LLMs), IIT Delhi](https://www.youtube.com/playlist?list=PLqGkIjcOyrGnjyBHl4GE2S9kX47X96FH-)
   - [CMU 10423 S24: Generative AI](https://www.cs.cmu.edu/~mgormley/courses/10423-s24/schedule.html) [Videos](https://archive.org/details/p04_20260318/)
   - [CMU 10799 S26: Diffusion & Flow Matching](https://www.youtube.com/playlist?list=PL9aTsZCk17O6ebBauPy7Mn8cQqXgt0Xtb)
+  - [CMU 11768 F26: AI Agents](https://www.cmu-agents.com) ([YouTube](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM))
   - [6.S183: A Practical Introduction to Diffusion Models - MIT](https://www.practical-diffusion.org/lectures/) ([YouTube](https://www.youtube.com/@MIT-6.S183), [2025 lectures](https://www.youtube.com/playlist?list=PL_1TbuIu65A_G908tHHvTnyQsueR17rMh))
   - [The Principles of Diffusion Models - Vizuara](https://www.youtube.com/playlist?list=PLPTV0NXA_ZShSUHKLhdHAdAw5oM9vM1Yf)
   - [Building LLMs from scratch - Vizuara](https://www.youtube.com/playlist?list=PLPTV0NXA_ZSgsLAr8YCgCwhPIJNNtexWu)
