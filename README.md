@@ -466,6 +466,7 @@ Table of Contents
   - [Pattern Analysis (2018) - FAU](https://www.fau.tv/course/id/655) ([Class 2017](https://www.fau.tv/course/id/544)) ([Class 2016](https://www.fau.tv/course/id/449)) ([Class 2015](https://www.fau.tv/course/id/355)) ([Class 2009](https://www.fau.tv/course/id/2))
   - [Pattern Recognition (2020-2021) - FAU](https://www.fau.tv/course/id/1579) ([Class 2012-2013](https://www.fau.tv/course/id/173))
   - [Beyond the Patterns (2020-2021) - FAU](https://www.fau.tv/course/id/1868)
+  - [Machine Learning (2020-2021) - FUB](https://www.youtube.com/playlist?list=PLs7Vp-pCDX7yu38RbJfuyMUrFZ5877uh1)
   - [MOOC - Machine Learning Part 1a - Udacity/Georgia Tech](https://www.youtube.com/playlist?list=PLAwxTw4SYaPl0N6-e1GvyLp5-MUMUjOKo) ([Part 1b](https://www.youtube.com/playlist?list=PLAwxTw4SYaPlkESDcHD-0oqVx5sAIgz7O) [Part 2](https://www.youtube.com/playlist?list=PLAwxTw4SYaPmaHhu-Lz3mhLSj-YH-JnG7) [Part 3](https://www.youtube.com/playlist?list=PLAwxTw4SYaPnidDwo9e2c7ixIsu_pdSNp))
   - [Pattern Recognition Class (2012)- Universität Heidelberg](https://www.youtube.com/playlist?list=PLuRaSnb3n4kRDZVU6wxPzGdx1CN12fn0w)
   - [Introduction to Machine Learning and Pattern Recognition - CBCSL OSU](https://www.youtube.com/playlist?list=PLcXJymqaE9PPGGtFsTNoDWKl-VNVX5d6b)
