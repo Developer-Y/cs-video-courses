@@ -1018,7 +1018,7 @@ Table of Contents
 - [Statistics 243 Introduction to Statistical Computing, Fall 2015 - UC Berkeley](https://www.youtube.com/playlist?list=PLIygTcviGPKCJjCMep25BtbRwehuNTd-l) ([Notes-2015](https://github.com/berkeley-stat243/stat243-fall-2015)) ([YouTube-2014](https://www.youtube.com/playlist?list=PLIygTcviGPKDwAtmOYy_dY_tPuE_8Gc68)) ([Notes-2014](https://github.com/berkeley-stat243/stat243-fall-2014)) ([YouTube-2013](https://www.youtube.com/playlist?list=PLIygTcviGPKBj_b9jy_ZkQM3v4r9iLocO))
 - [Mathematics for Machine Learning, Lectures by Ulrike von Luxburg - Tübingen Machine Learning](https://www.youtube.com/playlist?list=PL05umP7R6ij1a6KdEy8PVE9zoCv6SlHRS)
 - [Essential Mathematics for Machine Learning- July 2018 - IIT Roorkee - YouTube Lectures](https://www.youtube.com/playlist?list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE)
-- [Numerics of Machine Learning (Winter 2022/23) - Tübingen Machine Learning](https://www.youtube.com/playlist?list=PL05umP7R6ij2lwDdj7IkuHoP9vHlEcH0s)
+- [Numerics of Machine Learning (Winter 2026/27) - Tübingen Machine Learning](https://www.youtube.com/playlist?list=PLI051ac3sjA4) ([Winter 2022/23](https://www.youtube.com/playlist?list=PL05umP7R6ij2lwDdj7IkuHoP9vHlEcH0s))
 - [Nonlinear Dynamics and Chaos - Steven Strogatz, Cornell University](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V)
 - [Nonlinear Dynamics & Chaos - Virginia Tech](https://www.youtube.com/playlist?list=PLUeHTafWecAUqSh3Gy0NNr7H3OsXoC-aK)
 - [An introduction to Optimization on smooth manifolds (with book) - EPFL](https://www.nicolasboumal.net/book/)
