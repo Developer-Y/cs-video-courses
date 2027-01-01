@@ -621,6 +621,7 @@ Table of Contents
   - [Deep Learning (Fall 2020) - FAU](https://www.fau.tv/course/id/1600) ([Spring 2020](https://www.fau.tv/course/id/925)) ([Fall 2019](https://www.fau.tv/course/id/849)) ([Spring 2019](https://www.fau.tv/course/id/758)) ([Fall 2018](https://www.fau.tv/course/id/701)) ([Spring 2018](https://www.fau.tv/course/id/662))
   - [Deep Learning (Fall 2020) - Georgia Tech](https://www.youtube.com/playlist?list=PL-fZD610i7yB7gDnPDpFcKpHI9X8z3OQ7)
   - [Mathematics of Deep Learning (2021) - FAU](https://www.fau.tv/course/id/878)
+  - [CS-GA 3033 - Mathematics of Deep Learning (Spring 2022) - NYU](https://ballistic-fender-541.notion.site/Mathematics-of-Deep-Learning-Spring-22-1fbb28cb14ea4c8caf3e30c1d7e15381)
   - [CS7015 - Deep Learning - Prof. Mitesh M. Khapra - IIT Madras](https://www.youtube.com/playlist?list=PLyqSpQzTE6M9gCgajvQbc68Hk_JKGBAYT)
   - [ETH Zürich | Deep Learning in Scientific Computing 2023](https://www.youtube.com/playlist?list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm)
   - [University of Stuttgart | Analyzing Software using Deep Learning Summer 2020](https://software-lab.org/teaching/summer2020/asdl/)
