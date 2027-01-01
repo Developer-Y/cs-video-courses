@@ -684,6 +684,7 @@ Table of Contents
   - [Stanford CS330: Deep Multi-Task and Meta Learning I Autumn 2022](https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI)
   - [ES 661 (2023): Probabilistic Machine Learning - IIT Gandhinagar](https://www.youtube.com/playlist?list=PLftoLyLEwECBEJyfRBJoSBd0UaTjEcs3I)
   - [Information Retrieval in High Dimensional Data](https://www.youtube.com/playlist?list=PLaE1lKCe0jH3ePp9wCU1ygTquVOXY-UYv)
+  - [263-2400-00L Reliable and Interpretable Artificial Intelligence - Fall 2020, ETH Zürich](https://www.sri.inf.ethz.ch/teaching/riai2020) ([YouTube](https://www.youtube.com/playlist?list=PLWjm4hHpaNg6c-W7JjNYDEC_kJK9oSp0Y))
   - [Trustworthy Machine Learning - Winter Semester 2023-2024, University of Tübingen](https://scalabletrustworthyai.github.io/courses/tml_winter_2324/)
   - [Trustworthy Machine Learning - Winter Semester 2024-2025, University of Tübingen](https://scalabletrustworthyai.github.io/courses/tml_winter_2425/)
   - [Introduction to High Dimensional Statistics and Probability, by Christophe Giraud](https://www.imo.universite-paris-saclay.fr/~christophe.giraud/Orsay/HDPS.html) ([Lecture videos](https://www.youtube.com/playlist?list=PLhH-yRX5JhWf1k73zFeGafkPDi0iyAuwu))
